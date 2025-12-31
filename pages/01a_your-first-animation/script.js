@@ -4,10 +4,13 @@ gsap.to('.card', {
   duration: 5,
   onComplete: () => {
     gsap.to('.card', {
-      y: -20,
-      repeat: -1,
+      y: -100,
+        x: 200,
+      repeat: 0,
       yoyo: true,
-      duration: 0.5,
+      duration: 1,
+        rotate: -180,
+        scale: 0.5,
     });
   }
 });
